@@ -2,7 +2,7 @@
   "manifest_version": "0.4",
   "name": "analytics-mcp",
   "display_name": "Google Analytics MCP",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "MCP server for Google Analytics - run reports, get account info, realtime data, and more",
   "long_description": "Connect Claude to your Google Analytics 4 properties. Run core and realtime reports, get account summaries, property details, Google Ads links, annotations, and custom dimensions/metrics.",
   "author": {
