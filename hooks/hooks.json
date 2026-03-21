@@ -1,0 +1,24 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -z \"$GOOGLE_APPLICATION_CREDENTIALS\" ]; then echo '[google-analytics-mcp] Warning: GOOGLE_APPLICATION_CREDENTIALS is not set. Run: export GOOGLE_APPLICATION_CREDENTIALS=/path/to/service-account.json' >&2; elif [ ! -f \"$GOOGLE_APPLICATION_CREDENTIALS\" ]; then echo \"[google-analytics-mcp] Warning: Service account file not found at $GOOGLE_APPLICATION_CREDENTIALS\" >&2; fi"
+          }
+        ]
+      },
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Google Analytics 4 MCP context: Use get_account_summaries to get property IDs, then run_report for historical data or run_realtime_report for live data. property_id format: \"properties/123456\" or just the number.'"
+          }
+        ]
+      }
+    ]
+  }
+}
