@@ -11,3 +11,4 @@ CONTRIBUTING.md
 .gitignore
 .mcpbignore
 *.mcpb
+bump_version.sh
